@@ -2,3 +2,4 @@ black
 isort
 sphinx-rtd-theme
 numpydoc
+pytest
